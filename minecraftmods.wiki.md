@@ -1,4 +1,4 @@
 # minecraft _and mods_
-## [vanila](minecraft.wiki)
+## [vanilla](minecraft.wiki)
 ## mods
  --[hardrock terrafermacraft](hardrock.wiki)
