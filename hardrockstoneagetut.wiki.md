@@ -44,12 +44,19 @@ knap this into these by left clicking on a segment to brake it
 
 | | | | | |
 |-|-|-|-|-|
+|.|#|#|#|.|
+|.|#|#|#|.|
+|.|#|#|#|.|
+|.|#|#|#|.|
+|.|.|#|.|.|
+
+| | | | | |
+|-|-|-|-|-|
 |#|.|.|.|.|
 |#|#|.|.|.|
 |#|#|.|.|.|
 |#|#|.|.|.|
 
-|![knifeknapp](https://github.com/user-attachments/assets/de3fff0e-f353-44bf-9edc-ddd29feb4c4f)|
 once you have made:
 
 axe head
