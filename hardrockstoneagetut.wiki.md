@@ -68,6 +68,12 @@ then craft the heads with sticks head over stick
 
 you can cut down trees 
 
+you can use the knife to cut grass into straw
+
+the straw can be used to make thatch which is a non gravity block
+
+but you just go through it it can be made back into straw
+
 you can dig up clay which you can find  by the nearby plants
 
 you can then knap the clay to make:
