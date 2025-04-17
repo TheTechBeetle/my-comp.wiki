@@ -1,3 +1,4 @@
+## this is a almost exact guide from starting your game to geting your first copper things
 hardrock is **very** diffrent from [vanila](minecraft.wiki)
 
 for examples:
