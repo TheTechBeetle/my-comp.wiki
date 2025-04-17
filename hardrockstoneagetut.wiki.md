@@ -1,11 +1,11 @@
-## this is a almost exact guide from starting your game to geting your first copper tool
+## this is a almost exact guide from starting your game to getting your first copper tools
 
 ### about
-hardrock is **very** diffrent from [vanila](minecraft.wiki)
+hardrock is **very** different from [vanilla](minecraft.wiki)
 
 for examples:
 
-water is a nessesaty
+water is a necessity
 
 trees just hurt your fist if you just punch them
 
@@ -13,7 +13,7 @@ there are no wood tool
 
 iron is years in
 
-so: it's hard **reeeealy** hard indeed
+so: it's hard **reeeeally** hard indeed
 
 ## to start:
 
