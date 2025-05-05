@@ -155,7 +155,7 @@ then light the kiln on fire
 
 wait at least 10 minutes and it will disappear leaving the fired items in the hole
 
-this is a good time to make the [charcoal pit](---)
+this is a good time to make the [charcoal pit](https://github.com/TheTechBeetle/my-comp/wiki/hardrockcopperagetut.wiki#to-start-make-a-charcoal-pit)
 ## now use the pan to sift gravel 
 
 into: 
