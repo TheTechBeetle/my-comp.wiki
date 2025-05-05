@@ -1,6 +1,6 @@
-## this is a almost exact guide from starting your game to getting your first copper tools
+# this is a almost exact guide from starting your game to getting your first copper tools
 
-### about
+## about
 hardrock is **very** different from [vanilla](minecraft.wiki)
 
 for examples:
@@ -153,7 +153,7 @@ make a firestarter by adding 2 sticks together like
 
 then light the kiln on fire
 
-wait 10 minutes and it will disappear leaving the fired items in the hole
+wait at least 10 minutes and it will disappear leaving the fired items in the hole
 
 ## now use the pan to sift gravel 
 
@@ -169,6 +169,10 @@ into:
 once you have 60 copper powder
 
 put it in the vessel and put the vessel in another pit kiln
+
+wait exactly 10  minutes and it will disappear leaving the vessel 
+
+right click the vessel to open the casting interface. put your first mold
 
 
 
