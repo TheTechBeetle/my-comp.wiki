@@ -72,11 +72,11 @@ you can use the knife to cut grass into straw
 
 the straw can be used to make thatch which is a non gravity block
 
-but you just go through it it can be made back into straw
+but you just go through it. it can be made back into straw as a more compact storage method
 
 you can dig up clay which you can find  by the nearby plants
 
-you can then knap the clay to make:
+## now: knap the clay to make:
 
 | | | | | |
 |-|-|-|-|-|
@@ -109,3 +109,72 @@ you can then knap the clay to make:
 |#|#|.|#|#|
 |#|#|.|#|#|
 |#|#|.|#|#|
+
+| | | | | |
+|-|-|-|-|-|
+|.|.|.|.|.|
+|#|.|.|.|#|
+|#|#|#|#|#|
+|.|#|#|#|.|
+|.|.|.|.|.|
+
+| | | | | |
+|-|-|-|-|-|
+|#|#|#|#|#|
+|.|.|.|.|#|
+|.|#|#|#|.|
+|#|#|#|#|#|
+|#|#|#|#|#|
+
+| | | | | |
+|-|-|-|-|-|
+|#|#|#|#|#|
+|#|.|.|#|#|
+|#|.|.|#|X 3|
+|#|.|.|#|#|
+|#|#|#|#|#|
+
+## now: make 3 pit kilns
+
+in a V pattern
+
+to start dig a one block hole away from anything flammable
+
+use V to place the unfired items in the kiln
+
+then add 8 straw then 8 logs
+
+make a firestarter by adding 2 sticks together like
+
+| | |
+|-|-|
+| |stick|
+|stick| |
+
+then light the kiln on fire
+
+wait 10 minutes and it will disappear leaving the fired items in the hole
+
+## now use the pan to sift gravel 
+
+into: 
+
+|item given|chance|
+|-|-|
+|stones of the gravel type|easy|
+|flint|normal|
+|copper powder|uncommon|
+|gold nuggets|rare|
+
+once you have 60 copper powder
+
+put it in the vessel and put the vessel in another pit kiln
+
+
+
+
+
+
+
+
+
