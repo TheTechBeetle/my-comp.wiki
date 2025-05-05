@@ -12,6 +12,6 @@ dig a hole 1x1x1 or bigger
 
 3x3x1 is good
 
-then place a [log pile](https://github.com/TheTechBeetle/my-comp/wiki/hardrockcopperagetut.wiki/_edit#to-make-a-log-pile:)
+then place a [log pile](https://github.com/TheTechBeetle/my-comp/wiki/hardrockcopperagetut.wiki#to-make-a-log-pile:)
 
 ## to make a log pile:
