@@ -155,6 +155,7 @@ then light the kiln on fire
 
 wait at least 10 minutes and it will disappear leaving the fired items in the hole
 
+this is a good time to make the [charcoal pit](---)
 ## now use the pan to sift gravel 
 
 into: 
@@ -166,19 +167,33 @@ into:
 |copper powder|uncommon|
 |gold nuggets|rare|
 
-once you have 60 copper powder
+once you have 80 copper powder
 
 put it in the vessel and put the vessel in another pit kiln
 
 wait exactly 10  minutes and it will disappear leaving the vessel 
 
-right click the vessel to open the casting interface. put your first mold
+right click the vessel to open the casting interface. put your first mold in the slot it will fill with copper
 
+once it is 100% take it out and put in the next. do this for each mold
 
+after they are all full: drop the molds in water to cool them off
 
+then put the mold in the crafting grid to get the head and *mostly* the mold back
 
+put the head on a stick
 
+and do this for all 4 molds
 
+at the end of all this you will have: 
 
+|item|ammount|
+|-|-|
+|copper pickaxe|1|
+|copper saw|1|
+|copper chisel|1|
+|copper prospecters pickaxe|1|
+|ingot mold |6|
+|small vessel|1|
 
-
+and a bit more
