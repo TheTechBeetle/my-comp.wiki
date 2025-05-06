@@ -38,7 +38,7 @@ to make a charcoal forge
 
 ![charcoal forge1](https://github.com/user-attachments/assets/c7c95343-2f82-41c0-9185-2fbacb467bda)
 
-add any kind of stone. cobblestone is best because it can be made out of pebbles [[1]](https://github.com/TheTechBeetle/my-comp/wiki/hardrockcopperagetut.wiki#stones-you-can-just-pick-up)
+add any kind of stone. cobblestone is best because it can be made out of pebbles [[1]](https://github.com/TheTechBeetle/my-comp/wiki/hardrockcopperagetut.wiki#[1]-stones-you-can-just-pick-up)
 
 ![charcoal forge2](https://github.com/user-attachments/assets/a29e6963-8c27-4662-b7fa-e266aaae7dcb)
 
@@ -48,4 +48,4 @@ add any kind of stone. cobblestone is best because it can be made out of pebbles
 
 
 
-### stones you can just pick up
+[1] stones you can just pick up
