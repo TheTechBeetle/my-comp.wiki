@@ -3,7 +3,7 @@
 ## about
 hardrock is **very** different from [vanilla](minecraft.wiki)
 
-for examples:
+for example:
 
 water is a necessity
 
