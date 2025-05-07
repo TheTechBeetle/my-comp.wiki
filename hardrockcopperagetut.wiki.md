@@ -34,21 +34,30 @@ an example forge
 
 to make a charcoal forge
 
- dig a + shaped hole like
+ dig a 3D + shaped hole like
 
 ![charcoal forge1](https://github.com/user-attachments/assets/c7c95343-2f82-41c0-9185-2fbacb467bda)
 
-add any kind of stone. cobblestone is best because it can be made out of normal stones
+add any kind of stone around the middle block but not above
+. cobblestone is best because it can be made out of normal stones
 
 ![charcoal forge2](https://github.com/user-attachments/assets/a29e6963-8c27-4662-b7fa-e266aaae7dcb)
 
 and then add a charcoal pile with 7 or 8 layers
 
-to place a charcoal pile
+to place a charcoal pile shift right click with a lump of charcoal. click it again to add more
 
+you will have this:
 
+![charcoal forge3](https://github.com/user-attachments/assets/0febdbfa-1475-4973-8b2d-fe58ff35f6fb)
 
+use a firestarter to light it on fire it will look like this
 
+![charcoal forgelit](https://github.com/user-attachments/assets/ffa6808f-34ef-403f-b998-0dedea9cfaa8)
+
+open the forge gui. it will look like this
+
+![forgeui](https://github.com/user-attachments/assets/5728a5f6-8eb3-4063-b5a1-759a9d612a0a)
 
 
 
