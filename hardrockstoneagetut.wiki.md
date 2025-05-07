@@ -196,4 +196,6 @@ at the end of all this you will have:
 |ingot mold |6|
 |small vessel|1|
 
-and a bit more
+and a bit more.
+
+[**the next section**](hardrockcopperagetut)
