@@ -198,4 +198,4 @@ at the end of all this you will have:
 
 and a bit more.
 
-[**the next section**](hardrockcopperagetut)
+[**the next section**](hardrockcopperagetut.wiki)
