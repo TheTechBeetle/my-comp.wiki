@@ -1,4 +1,4 @@
 # games
 ## contents
-### [--minecraft](minecraftmods.wiki)
-### [--trailmakers](trailmakershome.wiki)
+> [minecraft](minecraftmods.wiki)
+> [trailmakers](trailmakershome.wiki)
