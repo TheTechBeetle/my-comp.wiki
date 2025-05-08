@@ -57,7 +57,9 @@ and open the forge gui. it will look something like this
 
 ![forgeui](https://github.com/user-attachments/assets/5728a5f6-8eb3-4063-b5a1-759a9d612a0a)
 
-## **Wood**
+## ore processing
+
+### **Wood**
 
 to start place a log upright on the ground
 
@@ -69,9 +71,11 @@ right click it with a axe until it turns into supports
 
 now craft the supports with a saw to make lumber
 
+### crafting
+
 make a crafting table with some planks. *lumber blocks*
 
-## ore processing
+
 
 
 
