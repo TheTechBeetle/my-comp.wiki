@@ -73,7 +73,7 @@ now craft the supports with a saw to make lumber
 
 ### crafting
 
-make a crafting table with some planks. *lumber blocks*
+make a crafting table the normal way with some planks. *lumber blocks*
 
 
 
