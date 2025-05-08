@@ -8,5 +8,10 @@
 
 all images are made in [excalidraw](https://excalidraw.com)
 
+## working on:
+
+> [hardrock terrafermacraft how to](hardrockcopperagetut.wiki)
+
+
 ## contents:
-### [--games](games.wiki)
+> [games](games.wiki)
