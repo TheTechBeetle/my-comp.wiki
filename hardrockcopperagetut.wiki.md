@@ -51,13 +51,30 @@ you will have this:
 
 ![charcoal forge3](https://github.com/user-attachments/assets/0febdbfa-1475-4973-8b2d-fe58ff35f6fb)
 
-use a firestarter to light it on fire it will look like this
+use a firestarter to light it on fire
 
-![charcoal forgelit](https://github.com/user-attachments/assets/ffa6808f-34ef-403f-b998-0dedea9cfaa8)
-
-open the forge gui. it will look like this
+and open the forge gui. it will look something like this
 
 ![forgeui](https://github.com/user-attachments/assets/5728a5f6-8eb3-4063-b5a1-759a9d612a0a)
+
+## **Wood**
+
+to start place a log upright on the ground
+
+now right click it with a axe to make a chopping block
+
+to make lumber: place a log on the block
+
+right click it with a axe until it turns into supports
+
+now craft the supports with a saw to make lumber
+
+make a crafting table with some planks. *lumber blocks*
+
+## ore processing
+
+
+
 
 
 
