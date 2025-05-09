@@ -92,7 +92,21 @@ now do some crafting
 |handstone|         
 |handstone| | |stick|
 |handstone|raw stone|raw stone|raw stone|
+|sluice| | |stick|
+|sluice| |stick|lumber|
+|sluice|stick|lumber|lumber|
+|wooden hopper|lumber| |lumber|
+|wooden hopper|lumber|chest|lumber|
+|wooden hopper| |lumber|
+|trapdoor|
+|trapdoor|lumber|lumber|lumber|
+|trapdoor|lumber|lumber|lumber|
+|slab|
+|slab|
+|slab|lumber|lumber|lumber|
 
+chests for storage. *you **will** need it* and everything else for ore processing
 
+![sluce](https://github.com/user-attachments/assets/f5b8f719-22d4-472f-88e1-6acdff5a339c)
 
-
+sluice setup
