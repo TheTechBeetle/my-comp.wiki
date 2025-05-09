@@ -75,9 +75,23 @@ now craft the supports with a saw to make lumber
 
 make a crafting table the normal way with some planks. *lumber blocks*
 
+use the chisel on some stone to make smooth stone
 
+now pickaxe this. to get raw stone brake all of the blocks around the raw stone and it will drop
 
+now do some crafting
 
+|item made | crafting | crafting | crafting |
+|-|-|-|-|
+|chest|lumber|lumber|lumber|
+|chest|lumber|      |lumber|
+|chest|lumber|lumber|lumber|
+|quern|
+|quern|smooth stone|smooth stone|smooth stone|
+|quern|raw stone|raw stone|raw stone|
+|handstone|         
+|handstone| | |stick|
+|handstone|raw stone|raw stone|raw stone|
 
 
 
