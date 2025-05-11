@@ -110,3 +110,7 @@ chests for storage. *you **will** need it* and everything else for ore processin
 ![sluce](https://github.com/user-attachments/assets/f5b8f719-22d4-472f-88e1-6acdff5a339c)
 
 sluice setup
+
+### ore locating
+
+###### by using the prospectors pickaxe
