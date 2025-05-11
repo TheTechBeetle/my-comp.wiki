@@ -163,8 +163,8 @@ into:
 |item given|chance|
 |-|-|
 |stones of the gravel type|easy|
-|flint|normal|
-|copper powder|uncommon|
+|copper powder|normal|
+|flint|uncommon|
 |gold nuggets|rare|
 
 once you have 80 copper powder
